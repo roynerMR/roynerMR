@@ -1,16 +1,15 @@
-## Hi there 👋
+# Royner Mora Rojas
 
-<!--
-**roynerMR/roynerMR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollo proyectos web que convierten datos de distintas fuentes en herramientas que se pueden usar y comprobar. Aquí comparto mis proyectos y las decisiones técnicas que hay detrás.
 
-Here are some ideas to get you started:
+## Proyecto destacado
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Radar de Ofertas Multinúcleo
+
+Comparador de precios de videojuegos para PC, PlayStation y Xbox, desarrollado como proyecto académico en equipo. El catálogo reúne más de 500 títulos comparables. Cada ficha ordena las ofertas por precio, destaca la más económica y muestra cuándo se consultó cada tienda.
+
+- **Interfaz web** con búsqueda, filtros, lista de favoritos e historial de precios.
+- **Captura automática** con Python y GitHub Actions. Firestore almacena el catálogo que consulta la aplicación publicada en Netlify.
+- **Evaluación de rendimiento** con 20 ejecuciones sobre el mismo conjunto de respuestas archivadas para comparar configuraciones de procesamiento.
+
+[Abrir el Radar](https://precious-tartufo-dfb689.netlify.app/) · [Ver métricas del proyecto](https://precious-tartufo-dfb689.netlify.app/#metricas)
