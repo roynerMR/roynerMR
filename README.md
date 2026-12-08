@@ -10,7 +10,7 @@ Comparador de precios de videojuegos para PC, PlayStation y Xbox. Proyecto acad�
 
 **[Probar la aplicación ↗](https://precious-tartufo-dfb689.netlify.app/)** · [Explorar las métricas ↗](https://precious-tartufo-dfb689.netlify.app/#metricas)
 
-[![Vista del Radar de Ofertas Multinúcleo con acceso al catálogo de videojuegos](radar-vista-previa.png)](https://precious-tartufo-dfb689.netlify.app/)
+[![Vista del Radar de Ofertas Multinúcleo con acceso al catálogo de videojuegos].](https://precious-tartufo-dfb689.netlify.app/)
 
 | Catálogo | Actualización | Rendimiento |
 | --- | --- | --- |
